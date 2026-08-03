@@ -28,3 +28,9 @@ Thumbs.db
 *.log
 logs/
 server/log
+
+# Runtime caches & stray uploads
+server/.cache/
+server/server/
+server/log
+
