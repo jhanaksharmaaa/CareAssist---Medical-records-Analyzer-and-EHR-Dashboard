@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Build outputs
+client/dist/
+dist/
+build/
+
+# Server uploads & env
+server/uploads/
+server/.env
+.env
+.env.local
+
+# Python venv (legacy)
+careassist_venv/
+
+# Legacy Flask app (kept for reference)
+legacy_flask/
+.qodo/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+logs/
+server/log

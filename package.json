@@ -1,0 +1,19 @@
+{
+  "name": "careassist-medical-analyzer",
+  "version": "2.0.0",
+  "description": "CareAssist - AI-Powered Medical Equipment Analyzer (MERN Stack)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm --prefix client run build",
+    "start": "concurrently -n server,client -c cyan,magenta \"npm run dev:server\" \"npm run start:client\"",
+    "start:client": "npm --prefix client run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
